@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wicked Good: Analysis of Act 1, Scene 1</title>
+    <link rel="stylesheet" href="src/wicked.css" />
+  </head>
+  <body>
+    <p class="eyebrow">
+      Wicked the Musical · Act 1, Scene 1 · 7 minutes 58 seconds
+    </p>
+    <h1>
+      Glinda dazzles through speech, song, and sight.<br />Elphaba takes the
+      spotlight without a sound.
+    </h1>
+
+    <div id="metrics"></div>
+
+    <section>
+      <h2>Visual and auditory presence</h2>
+      <p class="dek">
+        Each color is a character. Each bar indicates time on stage, while the
+        fill of the bar communicates the strength of a character's visual
+        presence during that time. The markings below indicate their auditory
+        presence, categories by sound type. Hover over any segment for details.
+      </p>
+      <div class="legends">
+        <div class="legend">
+          <b>Visual presence</b>
+          <span><i style="background: var(--key)"></i>Strong</span>
+          <span
+            ><i
+              style="
+                background: repeating-linear-gradient(
+                  45deg,
+                  var(--key) 0 2px,
+                  rgb(91 104 98 / 0.22) 3px 6px
+                );
+              "
+            ></i
+            >Mixed</span
+          >
+          <span><i style="background: var(--key); opacity: 0.22"></i>Low</span>
+          <span
+            ><i
+              style="
+                width: 10px;
+                height: 10px;
+                border-radius: 50%;
+                background: var(--ink);
+              "
+            ></i
+            >Key moment</span
+          >
+        </div>
+        <div class="legend">
+          <b>Auditory presence</b>
+          <span
+            ><svg class="key-line" width="24" height="10" viewBox="0 0 24 10">
+              <path d="M2,5 Q4,3 6,5 T10,5 T14,5 T18,5 T22,5" /></svg
+            >Singing</span
+          >
+          <span
+            ><svg
+              class="key-line dotted"
+              width="24"
+              height="10"
+              viewBox="0 0 24 10"
+            >
+              <path d="M2,5 H22" /></svg
+            >Mixed or other noise</span
+          >
+          <span
+            ><svg class="key-line" width="24" height="10" viewBox="0 0 24 10">
+              <path d="M2,5 H22" /></svg
+            >Speaking</span
+          >
+        </div>
+      </div>
+      <div id="chart"></div>
+    </section>
+
+    <section>
+      <h2>Seen versus heard</h2>
+      <p class="dek">
+        For each character, the solid bar is time in strong focus and the dotted
+        bar is time making any sound. Elphaba has no voice; the crowd
+        consistently serves as an audience for Glinda.
+      </p>
+      <div class="legends">
+        <div class="legend">
+          <b>Visual presence</b>
+          <span><i style="background: var(--key)"></i>Strong</span>
+          <span
+            ><i
+              style="
+                background: repeating-linear-gradient(
+                  -45deg,
+                  var(--key) 0 2px,
+                  rgb(91 104 98 / 0.22) 2px 4px
+                );
+              "
+            ></i
+            >Mixed</span
+          >
+          <span><i style="background: var(--key); opacity: 0.22"></i>Low</span>
+        </div>
+        <div class="legend">
+          <b>Auditory presence</b>
+          <span
+            ><i
+              style="
+                background: radial-gradient(
+                  circle,
+                  var(--key) 1.6px,
+                  transparent 1.4px
+                );
+                background-size: 4px 4px;
+              "
+            ></i
+            >Heard</span
+          >
+        </div>
+      </div>
+      <div id="seen-heard"></div>
+    </section>
+
+    <div id="tooltip"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.8.5/dist/d3.min.js"></script>
+    <script src="src/wicked.js"></script>
+  </body>
+</html>
